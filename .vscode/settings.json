@@ -1,0 +1,10 @@
+{
+    "workbench.experimental.cloudChanges.autoStore": "onShutdown",
+    "workbench.editor.alwaysShowEditorActions": true,
+    "workbench.editor.autoLockGroups": {
+        "workbench.editorinputs.searchEditorInput": true
+    },
+    "workbench.editor.limit.enabled": false,
+    "workbench.editor.scrollToSwitchTabs": true,
+    "workbench.editor.sharedViewState": true
+}
